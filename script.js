@@ -54,7 +54,7 @@ if (dot && ring) {
 if (window.matchMedia('(hover: hover)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   let lx = -100, ly = -100, live = 0;
   document.addEventListener('mousemove', e => {
-    if (live > 24 || Math.hypot(e.clientX - lx, e.clientY - ly) < 26) return;
+    if (document.body.classList.contains('recruiter-mode') || live > 24 || Math.hypot(e.clientX - lx, e.clientY - ly) < 26) return;
     lx = e.clientX; ly = e.clientY; live++;
     const s = document.createElement('span');
     s.className = 'spark' + (Math.random() < 0.4 ? ' alt' : '');
