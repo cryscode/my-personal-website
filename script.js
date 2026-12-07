@@ -246,13 +246,22 @@ if (quizEl && Array.isArray(window.BREED_QUIZ)) {
     nextBtn.textContent = i === data.length - 1 ? 'see my score' : 'next';
     nextBtn.hidden = false;
   }
-
+  
   nextBtn.addEventListener('click', () => {
     if (i < data.length - 1) { i++; render(); return; }
     playEl.hidden = true;
     resultEl.hidden = false;
     document.getElementById('quiz-final').textContent = score + ' / ' + data.length;
+
+    const finalMsg = document.getElementById('quiz-final-msg');
+
+    if (score <= 3) {
+      finalMsg.textContent = "Looks like you could use a little help! Maybe you should try my Breed Identifier (just saying).";
+    } else {
+      finalMsg.textContent = "I'll admit, you're pretty good! But my Breed Identifier could also give you some health info... wink wink";
+    }
   });
+
   document.getElementById('quiz-again').addEventListener('click', () => {
     i = 0; score = 0;
     resultEl.hidden = true;

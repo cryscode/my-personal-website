@@ -94,6 +94,7 @@
           <p class="quiz-top"><span>all done</span></p>
           <p class="big" id="quiz-final">0 / 5</p>
           <p class="quiz-feedback">My breed identifier scored 99% on its test set. How did you do?</p>
+          <p class="quiz-feedback" id="quiz-final-msg"></p>
           <button class="btn-primary" id="quiz-again">play again</button>
         </div>
       </div>
@@ -119,7 +120,6 @@
 </section>
 
 <script>
-/* EDIT ME: put your photos in images/play/ and change the breeds to match each photo. */
 window.BREED_QUIZ = [
   { image: 'images/play/dog1.jpg', answer: 'Golden Retriever',
     options: ['Golden Retriever', 'Labrador Retriever', 'Irish Setter', 'Nova Scotia Duck Tolling Retriever'],
