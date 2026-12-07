@@ -115,8 +115,8 @@
       <div class="row-text">
         <p class="row-tag">hackathon, personal safety</p>
         <h3 class="row-title">click the baklava</h3>
-        <p>What if asking for help didn't look like asking for help? That was the question behind this safety app. You set a hidden tap sequence that only you know, and when you use it, a trusted contact silently gets your live location.</p>
-        <p>We built it with a team at a hackathon, in React and TypeScript, racing the clock the whole way.</p>
+        <p>What if asking for help didn't look like asking for help? That was the question behind this safety app. You set a hidden tap sequence that only you know, and when you use it, a trusted contact silently gets your live location by text.</p>
+        <p>We built it in 36 hours with React Native and Twilio, and it won the Tech for Good Award out of 30+ teams.</p>
         <span class="badge">tech for good award</span>
       </div>
     </div>
@@ -132,8 +132,9 @@
       <div class="row-text">
         <p class="row-tag">machine learning, computer vision</p>
         <h3 class="row-title">ai dog &amp; cat breed identifier</h3>
-        <p>Everyone has pointed at a dog and wondered what breed it is. We turned that question into something more useful: upload a photo, and our computer vision model identifies the breed, then surfaces health, diet, and care guidance for that specific animal.</p>
-        <p>It's a team project, and we're still building it.</p>
+        <p>Everyone has pointed at a dog and wondered what breed it is. Our team of six turned that question into something more useful: upload a photo, and the model identifies the breed, then surfaces health, diet, and care guidance for that specific animal.</p>
+        <p>It covers 146 breeds and reached 99% test accuracy. We used Grad-CAM to check that it was looking at the animal and not the background.</p>
+        <span class="badge">146 breeds, 99%+ test accuracy</span>
       </div>
     </div>
 
@@ -156,21 +157,40 @@
 
     <div class="gallery-row flip reveal">
       <div class="gallery-photo">
-        <div class="photo-wrap">
-          <div class="photo-frame wide" data-ph="project image: images/waste-sorter.png">
-            <img src="images/waste-sorter.png" alt="ML Waste Sorting System" onerror="this.remove()"/>
+        <div class="lens-card" id="lens" data-mode="traditional">
+          <p class="lens-hint">try it: two lenses, one stylist</p>
+          <p class="lens-sub">a made-up example, tap to switch how she gets scored</p>
+          <div class="lens-toggle">
+            <button class="lens-btn" data-mode="traditional" aria-pressed="true">traditional credit</button>
+            <button class="lens-btn" data-mode="cashflow" aria-pressed="false">cash flow</button>
           </div>
+          <p class="lens-person">Maya, freelance braider</p>
+          <ul class="lens-facts" id="lens-facts">
+            <li><span>credit history</span><span>11 months</span></li>
+            <li><span>past loans</span><span>none</span></li>
+            <li><span>card limit</span><span>$500</span></li>
+          </ul>
+          <div class="lens-meter"><div class="lens-meter-fill" id="lens-meter-fill"></div></div>
+          <p class="lens-verdict" id="lens-verdict">thin file, looks risky</p>
+          <div class="lens-auc-row">
+            <span id="lens-auc-label">model accuracy (AUC), traditional credit features</span>
+            <span class="lens-auc-num" id="lens-auc-num">0.58</span>
+          </div>
+          <div class="lens-auc-bar"><div class="lens-auc-fill" id="lens-auc-fill"></div></div>
+          <p class="lens-note">Maya is invented for this demo. The two AUC scores are the real results from the project.</p>
         </div>
       </div>
       <div class="row-text">
-        <p class="row-tag">machine learning, sustainability</p>
-        <h3 class="row-title">ml waste sorting system</h3>
-        <p>Point a camera at a piece of trash and it tells you, in real time, whether it's plastic, metal, glass, paper, or organic waste. I started with the real-world problem and worked backward to the model.</p>
-        <p>It's live, so you can try it yourself.</p>
-        <a href="https://gwqntv.csb.app/" target="_blank" class="row-link">try it live &rarr;</a>
+        <p class="row-tag">machine learning, fintech</p>
+        <h3 class="row-title">fair credit for gig-economy beauty pros</h3>
+        <p>A credit score can't see a hairstylist's real income, so I asked what scoring would look like if it could. Using 2,000 simulated borrowers in the beauty industry, I compared a baseline, a traditional credit model, and a cash-flow model built on booking activity, repeat-client rate, and income stability.</p>
+        <p>The cash-flow model reached 0.77 AUC against 0.58 for traditional credit features, and it held up under five-fold cross-validation and 20 simulations with weakened signals.</p>
+        <span class="badge">2nd place, kode with klossy ml x finance challenge</span>
+        <a href="https://github.com/cryscode/fair-credit-for-gig-economy-beauty-professionals" target="_blank" class="row-link">see the code &rarr;</a>
       </div>
     </div>
 
+  </div>
   <div class="see-all reveal">
     <a href="projects.html" class="btn-primary">see all projects</a>
   </div>
@@ -190,7 +210,7 @@
       <div>
         <p class="exp-role">project manager &amp; product designer</p>
         <p class="exp-company">JXTCOMM</p>
-        <p class="exp-narrative">I owned a product from vision to launch: setting direction, aligning a cross-functional team, and making the calls that decide whether something actually ships. The platform handled <strong>automated messaging and event coordination</strong> and ended up dispatching over 2 million messages across high-traffic events. I turned user research into a pitch deck that got stakeholders on board, then rolled the product out to 500+ beta users, with feedback loops that kept making it better after launch.</p>
+        <p class="exp-narrative">On a four-person startup team, I helped take a communication platform from idea to launch: automated messaging and event coordination that ended up supporting <strong>2M+ message dispatches</strong> across high-traffic events. I worked closely with the engineer to keep a two-month build on schedule, ran usability tests with 20 users to find what was confusing before launch, and turned the research into a pitch deck that guided the beta rollout to 500+ users.</p>
       </div>
     </div>
 
@@ -208,16 +228,18 @@
 
     <div class="exp-item reveal">
       <div>
-        <p class="exp-date">at baylor</p>
+        <p class="exp-date">May 2026 to present</p>
         <p class="exp-location">Waco, Texas</p>
       </div>
       <div>
-        <p class="exp-role">campus involvement</p>
+        <p class="exp-role">campus leadership</p>
         <p class="exp-company">Baylor University</p>
+        <p class="exp-narrative">One of 22 students chosen as an <strong>ECS Ambassador</strong>, I lead 40+ campus tours and info sessions a semester and mentor prospective students one on one. As an <strong>NSBE Senator and Freshman Ambassador</strong>, I represent our chapter at national conferences and help new members find the resources they need.</p>
         <div class="campus-tags">
-          <span class="campus-tag">ECS Ambassador, Baylor School of Engineering &amp; CS</span>
-          <span class="campus-tag">NSBE Senator &amp; Freshman Ambassador</span>
-          <span class="campus-tag">SWE Freshman Council</span>
+          <span class="campus-tag">SWE</span>
+          <span class="campus-tag">ColorStack</span>
+          <span class="campus-tag">Rewriting The Code</span>
+          <span class="campus-tag">KWK</span>
         </div>
       </div>
     </div>
@@ -230,32 +252,32 @@
   <p class="section-label reveal">beyond the code</p>
   <h2 class="section-title reveal">outside of <em>tech</em></h2>
   <p class="scrap-intro reveal">Believe it or not, engineers can have fun too.</p>
-<div class="scrap-grid">
-  <div class="scrap-card reveal">
-    <div class="photo-wrap">
-      <div class="photo-frame" data-ph="add a photo: images/community.jpg">
-        <img src="images/community.jpg" alt="Community" onerror="this.remove()"/>
+  <div class="scrap-grid">
+    <div class="scrap-card reveal">
+      <div class="photo-wrap">
+        <div class="photo-frame" data-ph="add a photo: images/community.jpg">
+          <img src="images/community.jpg" alt="Community" onerror="this.remove()"/>
+        </div>
       </div>
+      <p class="caption">community over everything</p>
     </div>
-    <p class="caption">community over everything</p>
-  </div>
-  <div class="scrap-card reveal">
-    <div class="photo-wrap">
-      <div class="photo-frame" data-ph="add a photo: images/skincare.jpg">
-        <img src="images/skincare.jpg" alt="Skincare!!" onerror="this.remove()"/>
+    <div class="scrap-card reveal">
+      <div class="photo-wrap">
+        <div class="photo-frame" data-ph="add a photo: images/skincare.jpg">
+          <img src="images/skincare.jpg" alt="Skincare!!" onerror="this.remove()"/>
+        </div>
       </div>
+      <p class="caption">the daily lineup</p>
     </div>
-    <p class="caption">the daily lineup</p>
-  </div>
-  <div class="scrap-card reveal">
-    <div class="photo-wrap">
-      <div class="photo-frame" data-ph="add a photo: images/hiking.jpg">
-        <img src="images/hiking.jpg" alt="Hiking with a friend" onerror="this.remove()"/>
+    <div class="scrap-card reveal">
+      <div class="photo-wrap">
+        <div class="photo-frame" data-ph="add a photo: images/hiking.jpg">
+          <img src="images/hiking.jpg" alt="Hiking with a friend" onerror="this.remove()"/>
+        </div>
       </div>
+      <p class="caption">went hiking with a friend and 100% recommend</p>
     </div>
-    <p class="caption">went hiking with a friend and 100% recommend</p>
   </div>
- </div>
 </section>
 
 <!-- SKILLS -->
@@ -270,10 +292,12 @@
         <span class="skill-tag">JavaScript</span>
         <span class="skill-tag">TypeScript</span>
         <span class="skill-tag">React</span>
+        <span class="skill-tag">React Native</span>
         <span class="skill-tag">C++</span>
-        <span class="skill-tag">Java</span>
         <span class="skill-tag">HTML / CSS</span>
         <span class="skill-tag">Git / GitHub</span>
+        <span class="skill-tag">Docker</span>
+        <span class="skill-tag">Vercel</span>
       </div>
     </div>
     <div class="reveal">
@@ -281,23 +305,24 @@
       <div class="skill-tags">
         <span class="skill-tag">Product Strategy</span>
         <span class="skill-tag">User Research</span>
+        <span class="skill-tag">Usability Testing</span>
         <span class="skill-tag">Roadmapping</span>
-        <span class="skill-tag">Go-to-Market</span>
-        <span class="skill-tag">Stakeholder Management</span>
+        <span class="skill-tag">Agile</span>
       </div>
     </div>
     <div class="reveal">
       <p class="skill-group-title">data &amp; ml</p>
       <div class="skill-tags">
         <span class="skill-tag">Machine Learning</span>
-        <span class="skill-tag">Data Visualization</span>
-        <span class="skill-tag">Analytics</span>
+        <span class="skill-tag">TensorFlow</span>
+        <span class="skill-tag">Keras</span>
+        <span class="skill-tag">scikit-learn</span>
         <span class="skill-tag">NumPy</span>
         <span class="skill-tag">Pandas</span>
         <span class="skill-tag">Matplotlib</span>
         <span class="skill-tag">Seaborn</span>
         <span class="skill-tag">Plotly</span>
-        <span class="skill-tag">Teachable Machine</span>
+        <span class="skill-tag">Google Colab</span>
       </div>
     </div>
     <div class="reveal">

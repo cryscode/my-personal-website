@@ -473,3 +473,79 @@ section.alt { background: var(--warm-white); }
 @media (max-width: 768px) {
   .proj-grid { grid-template-columns: 1fr; }
 }
+
+/* ── FAIR CREDIT LENS DEMO ── */
+.lens-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 1.6rem;
+  box-shadow: 0 20px 50px rgba(201, 115, 106, 0.15);
+  position: relative;
+  transform: rotate(2deg);
+  transition: transform 0.4s;
+}
+.lens-card:hover { transform: rotate(0deg); }
+.lens-card::before {
+  content: '';
+  position: absolute;
+  top: -14px; left: 50%;
+  width: 90px; height: 28px;
+  transform: translateX(-50%) rotate(-3deg);
+  background: rgba(232, 196, 184, 0.75);
+  border-radius: 2px;
+}
+.lens-hint { font-family: var(--hand); font-size: 1.5rem; color: var(--rose); line-height: 1.1; }
+.lens-sub { font-size: 0.78rem; color: var(--muted); margin: 0.2rem 0 1rem; }
+.lens-toggle {
+  display: flex;
+  gap: 0.3rem;
+  background: var(--warm-white);
+  padding: 0.3rem;
+  border-radius: 40px;
+  margin-bottom: 1.3rem;
+}
+.lens-btn {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding: 0.55rem 0.4rem;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s;
+}
+.lens-btn[aria-pressed="true"] { background: var(--rose); color: #fff; }
+.lens-person { font-family: var(--serif); font-size: 1.35rem; margin-bottom: 0.7rem; }
+.lens-facts { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; margin-bottom: 1.2rem; }
+.lens-facts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.88rem;
+  color: var(--ink-light);
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed var(--line);
+}
+.lens-facts li span:last-child { color: var(--deep-rose); font-weight: 500; text-align: right; }
+.lens-meter { height: 12px; background: var(--warm-white); border-radius: 40px; overflow: hidden; }
+.lens-meter-fill {
+  height: 100%;
+  width: 28%;
+  background: var(--soft-mauve);
+  border-radius: 40px;
+  transition: width 0.8s cubic-bezier(.2, .9, .3, 1.2), background 0.4s;
+}
+.lens-card[data-mode="cashflow"] .lens-meter-fill { background: var(--rose); }
+.lens-verdict { font-family: var(--hand); font-size: 1.5rem; color: var(--deep-rose); margin: 0.5rem 0 1.1rem; min-height: 1.6rem; }
+.lens-auc-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.78rem; color: var(--muted); margin-bottom: 0.35rem; }
+.lens-auc-num { font-family: var(--serif); font-size: 1.6rem; color: var(--rose); }
+.lens-auc-bar { height: 8px; background: var(--warm-white); border-radius: 40px; overflow: hidden; }
+.lens-auc-fill { height: 100%; width: 58%; background: var(--rose); border-radius: 40px; transition: width 0.9s ease; }
+.lens-note { font-size: 0.7rem; color: var(--muted); margin-top: 0.9rem; line-height: 1.5; }
+
+@media (max-width: 768px) {
+  .lens-card { transform: none; max-width: 380px; margin: 0 auto; }
+}
