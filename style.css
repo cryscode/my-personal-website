@@ -607,7 +607,7 @@ body, nav, section { transition: background-color 0.35s ease, color 0.35s ease; 
 :root[data-theme="dark"] .view-toggle[aria-pressed="true"] { color: #1a1210; }
 :root[data-theme="dark"] body::before { opacity: 0.15; }
 
-/* ── CURSOR SPARKLE TRAIL ── */
+/* ── CURSOR SPARKLE TRAIL ── 
 .spark {
   position: fixed;
   pointer-events: none;
@@ -622,7 +622,7 @@ body, nav, section { transition: background-color 0.35s ease, color 0.35s ease; 
 @keyframes spark {
   0%   { opacity: 0.95; transform: translate(-50%, -50%) scale(1) rotate(0deg); }
   100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(0.2) rotate(var(--rot)); }
-}
+}*/
 
 /* ── SKINCARE HOTSPOTS ── */
 .hot {

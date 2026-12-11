@@ -50,7 +50,7 @@ if (dot && ring) {
   });
 }
 
-/* ── SPARKLE TRAIL (mouse only, skipped for reduced motion) ── */
+/* ── SPARKLE TRAIL (mouse only, skipped for reduced motion) ── 
 if (window.matchMedia('(hover: hover)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   let lx = -100, ly = -100, live = 0;
   document.addEventListener('mousemove', e => {
@@ -67,7 +67,7 @@ if (window.matchMedia('(hover: hover)').matches && !window.matchMedia('(prefers-
     document.body.appendChild(s);
     s.addEventListener('animationend', () => { s.remove(); live--; });
   });
-}
+}*/
 
 /* ── SCROLL REVEAL ── */
 const observer = new IntersectionObserver(entries => {
